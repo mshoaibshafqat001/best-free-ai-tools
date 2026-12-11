@@ -968,8 +968,9 @@ function guideCard(g){
  +'<div class="card-body"><span class="tag">'+esc(g.cat)+'</span><h3>'+esc(g.title)+'</h3><p>'+esc(g.desc)+'</p>'
  +'<span class="open">Read the guide <span class="arr">→</span></span></div></a>';
 }
-/* Adsterra: exactly two banners (728x90 under the hero, 300x250 before the
-   guides), no Popunder and no other ad slots. Each banner is loaded inside
+/* Adsterra: two banners (728x90 under the hero, 300x250 before the
+   guides) plus one Social Bar (loaded once, site-wide, before </body>),
+   no Popunder and no other ad slots. Each banner is loaded inside
    its own iframe placed directly in the visible slot, with the Adsterra
    atOptions + script running inside that iframe document exactly as issued.
    The old approach ran the scripts in a hidden staging div and then moved
@@ -1459,5 +1460,7 @@ document.addEventListener("click",function(e){
 },true);
 render(true);
 </script>
+<!-- Adsterra Social Bar (Ad Unit 32807244, SocialBar_1) — site-wide, in addition to the two banner ads above. No Popunder. -->
+<script data-cfasync="false" src="https://bauval.org/14/ec158cbb2d6fa6f8927cd5446e0d4ea8"></script>
 </body>
 </html>
