@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://best-free-ai-tools.pages.dev/sitemap.xml
